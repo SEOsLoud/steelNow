@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SteelNow",
+  "description": "Instant delivery app for stainless steel construction materials. Purchase pipes, sheets, and fittings with AI-powered material advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
